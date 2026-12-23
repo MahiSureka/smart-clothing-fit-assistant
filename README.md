@@ -2,6 +2,9 @@
 
 A machine learning-powered web application that helps users estimate how well a clothing size may fit them.
 
+**Live Demo:** 
+[Try Smart Clothing Fit Assistant](https://smart-clothing-fit-assistant.streamlit.app/)
+
 ## Features
 - Select a garment from the available catalogue.
 - Enter personal measurements and body details.
